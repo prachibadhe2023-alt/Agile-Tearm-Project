@@ -1,2 +1,2 @@
-# Agile-Tearm-Project
+# Agile-Team-Project
 Mini project for Agile practical
